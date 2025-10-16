@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller de Animaciones y Transiciones</title>
+  <style>
+button {
+    background-color: #2196F3; /* color inicial */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.5s ease; /* transición suave */            
+}
+button:hover {
+  background-color: #ff0000; /* color al pasar el cursor */
+}
+.cuadro {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  animation: mover 3s infinite alternate; /* nombre, duración, repetición, dirección */
+}
+
+@keyframes mover {
+  from { left: 0px; }
+  to { left: 200px; }
+}
+
+img {
+  width: 200px;
+  opacity: 1;
+  transition: transform 0.5s, opacity 0.5s; /* transiciones suaves */
+  border-radius: 10px;
+}
+
+img:hover {
+  transform: scale(1.2); /* agranda la imagen */
+  opacity: 0.7; /* más transparente */
+}
+
+  </style>
+</head>
+<body>
+
+<h2>Punto 1: Transición de color en un botón</h2>
+<button>Pasar el mouse</button>
+
+<h2>Punto 2: Animación de movimiento</h2>
+<div class="cuadro"></div>
+
+<h2>Punto 3: Transición de tamaño y opacidad</h2>
+<img src="imagen1.jpg" alt="Ejemplo de imagen">
+
+</body>
+</html>
